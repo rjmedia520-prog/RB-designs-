@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RB Designs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px;
+    }
+
+    .logo {
+      width: 150px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 3px;
+      margin: 10px 0;
+    }
+
+    .stars {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(white 1px, transparent 1px);
+      background-size: 40px 40px;
+      opacity: 0.2;
+      z-index: -1;
+    }
+
+    .section {
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      padding: 30px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 500px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    select, input, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 90%;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      background: white;
+      color: black;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #ddd;
+    }
+
+    .contact {
+      font-size: 1.5rem;
+      margin-top: 10px;
+    }
+
+    footer {
+      padding: 20px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<header>
+  <!-- Replace logo.png with your actual logo file -->
+  <img src="logo.png" alt="RB Designs Logo" class="logo">
+  <h1>RB Designs</h1>
+  <p>Creative • Clean • Professional</p>
+</header>
+
+<section class="section">
+  <div class="card">
+    <h2>About Us</h2>
+    <p>We create clean, modern designs for businesses, brands, and personal projects. From logos to full branding, RB Designs brings your ideas to life.</p>
+  </div>
+
+  <div class="card">
+    <h2>Order a Service</h2>
+    <p>Select what you need and we’ll get back to you.</p>
+
+    <select>
+      <option>Select Service</option>
+      <option>Logo Design</option>
+      <option>Website Design</option>
+      <option>Full Branding Package</option>
+    </select>
+
+    <input type="text" placeholder="Your Name">
+    <input type="text" placeholder="Your Email">
+    <button onclick="alert('Order sent! We will contact you soon.')">Submit Order</button>
+  </div>
+
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p>Call or text us anytime:</p>
+    <div class="contact">304-610-9083</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 RB Designs</p>
+</footer>
+
+</body>
+</html>
